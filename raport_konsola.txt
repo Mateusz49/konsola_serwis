@@ -1,0 +1,3 @@
+========== RAPORT ZLECEN SERWISOWYCH ==========
+
+Numer zlecenia: ZLEC/2026/001 | Klient: Mateusz | Model sprzetu: Lenovo | Czy firma? Tak | Priorytet: 3 | Koszt bazowy: 200.000000 | Koszt koncowy: 270.000000
